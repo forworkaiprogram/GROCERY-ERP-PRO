@@ -1,0 +1,8 @@
+project_type: app
+platforms:
+  android: true
+migration:
+  platforms:
+    android:
+      deprecated: false
+      enabled: true
