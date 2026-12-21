@@ -28,3 +28,6 @@ cd backend && pytest -q            # backend tests
 ## Status
 See `documentation/architecture/STATUS.md` for the phase-by-phase delivery
 status, evidence, and remaining production-readiness tasks.
+
+## Mobile — مزرعتي بلس
+The offline Arabic RTL Flutter Android app is in `mobile/`. It uses local SQLite, RBAC, POS/debt transactions, annual licensing, reports/exports, and native Bluetooth thermal printing. See `mobile/README.md` for build and licensing instructions. The existing Python desktop application is unchanged.
